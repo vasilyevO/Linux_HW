@@ -1,0 +1,54 @@
+
+Filesystem                Size      Used Available Use% Mounted on
+/dev/root                 4.9G      2.3G      2.6G  47% /
+devtmpfs                 91.3M         0     91.3M   0% /dev
+#!/bin/bash
+USER=Oleg
+pwd
+echo "Done!"
+   0 cd /tmp
+   1 vi file.txt
+   2 ls
+   3 df -h | head 3
+   4 df -h | head -3
+   5 df -h | head -3 >> file.txt
+   6 cat file.txt
+   7 ls -la
+   8 chmod g-wx
+   9 chmod g -wx
+  10 chmod g-wx file.txt
+  11 ls -la
+  12 chmod 774 file.txt
+  13 ls -la
+  14 chmod 070 file.txt
+  15 ls -la
+  16 vi myfirstbashscript.sh
+  17 ls
+  18 chmod u+x myfirstbashscript.sh
+  19 ls -la
+  20 which 
+  21 whereami
+  22 whereiam
+  23 which myfirstbashscript.sh
+  24 env
+  25 USER=Oleg
+  26 env
+  27 echo Hello $USER
+  28 vi myfirstbashscript.sh
+  29 myfirstbashscript.sh
+  30 vi myfirstbashscript.sh
+  31  ./myfirstbashscript.sh
+  32 whereis myfirstbashscript
+  33 whereis myfirstbashscript.sh
+  34 cd ..
+  35 whereis myfirstbashscript.sh
+  36 pwd
+  37 cd /temp
+  38 cd /tmp
+  39 pwd
+  40 vi myfirstbashscript.sh
+  41  ./myfirstbashscript.sh
+  42 pwd -P
+  43 cat myfirstbashscript.sh >> file.txt
+  44 cat file.txt
+  45 history >> file.txt
